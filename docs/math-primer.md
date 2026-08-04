@@ -187,7 +187,7 @@ Packing and length-aware batching reduce waste but complicate masks and credit a
 
 ## Primary reading
 
-- Sutton and Barto, [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html).
+- Sutton and Barto, [Reinforcement Learning: An Introduction](https://incompleteideas.net/book/the-book-2nd.html).
 - Williams, [Simple statistical gradient-following algorithms for connectionist reinforcement learning](https://doi.org/10.1007/BF00992696).
 - Schulman et al., [Generalized Advantage Estimation](https://arxiv.org/abs/1506.02438) and [PPO](https://arxiv.org/abs/1707.06347).
 - Ouyang et al., [InstructGPT](https://arxiv.org/abs/2203.02155).
