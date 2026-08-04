@@ -1,0 +1,687 @@
+version: 0.1.0
+reviewed: '2026-08-03'
+resources:
+  - id: sutton-barto
+    name: 'Reinforcement Learning: An Introduction'
+    url: https://incompleteideas.net/book/the-book-2nd.html
+    type: book
+    stages: [foundations]
+    access: open-access
+    maturity: reference
+    why: 'The standard foundation for value functions, policy gradients, exploration, and MDP reasoning.'
+    reviewed: '2026-08-03'
+  - id: david-silver-course
+    name: David Silver Reinforcement Learning Course
+    url: https://www.davidsilver.uk/teaching/
+    type: course
+    stages: [foundations]
+    access: open-access
+    maturity: reference
+    why: 'A concise lecture sequence connecting dynamic programming, value learning, and policy gradients.'
+    reviewed: '2026-08-03'
+  - id: spinning-up
+    name: OpenAI Spinning Up
+    url: https://spinningup.openai.com/en/latest/
+    type: course
+    stages: [foundations]
+    access: open-source
+    maturity: reference
+    why: 'An implementation-oriented introduction to policy optimization with equations and compact reference code.'
+    reviewed: '2026-08-03'
+  - id: reinforce
+    name: REINFORCE
+    url: https://doi.org/10.1007/BF00992696
+    type: paper
+    stages: [foundations, online-rl]
+    access: open-access
+    maturity: reference
+    why: 'Introduces the score-function estimator underlying modern language-model policy-gradient methods.'
+    reviewed: '2026-08-03'
+  - id: trpo
+    name: Trust Region Policy Optimization
+    url: https://arxiv.org/abs/1502.05477
+    type: paper
+    stages: [foundations, online-rl]
+    access: open-access
+    maturity: reference
+    why: 'Provides the trust-region motivation from which PPO derives its practical update constraint.'
+    reviewed: '2026-08-03'
+  - id: gae
+    name: Generalized Advantage Estimation
+    url: https://arxiv.org/abs/1506.02438
+    type: paper
+    stages: [foundations, online-rl]
+    access: open-access
+    maturity: reference
+    why: 'Develops the widely used bias-variance trade-off for estimating policy advantages.'
+    reviewed: '2026-08-03'
+  - id: ppo
+    name: Proximal Policy Optimization Algorithms
+    url: https://arxiv.org/abs/1707.06347
+    type: paper
+    stages: [foundations, online-rl]
+    access: open-access
+    maturity: reference
+    why: 'Defines the clipped policy objective used in canonical RLHF training pipelines.'
+    reviewed: '2026-08-03'
+  - id: deep-rl-human-preferences
+    name: Deep Reinforcement Learning from Human Preferences
+    url: https://arxiv.org/abs/1706.03741
+    type: paper
+    stages: [preference-data, reward-modeling, online-rl]
+    access: open-access
+    maturity: reference
+    why: 'Establishes preference comparisons and learned rewards as a scalable policy-training signal.'
+    reviewed: '2026-08-03'
+  - id: learning-to-summarize
+    name: Learning to Summarize from Human Feedback
+    url: https://arxiv.org/abs/2009.01325
+    type: paper
+    stages: [reward-modeling, online-rl, evaluation]
+    access: open-access
+    maturity: reference
+    why: 'Demonstrates language-model reward learning and policy optimization on a subjective generation task.'
+    reviewed: '2026-08-03'
+  - id: webgpt
+    name: WebGPT
+    url: https://arxiv.org/abs/2112.09332
+    type: paper
+    stages: [sft, reward-modeling, online-rl, agentic-rl]
+    access: open-access
+    maturity: reference
+    why: 'Combines imitation, browser actions, preference learning, and rejection sampling for grounded answers.'
+    reviewed: '2026-08-03'
+  - id: instructgpt
+    name: Training Language Models to Follow Instructions with Human Feedback
+    url: https://arxiv.org/abs/2203.02155
+    type: paper
+    stages: [sft, reward-modeling, online-rl, evaluation]
+    access: open-access
+    maturity: reference
+    why: 'Documents the influential SFT, reward-model, and PPO pipeline for instruction following.'
+    reviewed: '2026-08-03'
+  - id: constitutional-ai
+    name: Constitutional AI
+    url: https://arxiv.org/abs/2212.08073
+    type: paper
+    stages: [sft, preference-data, online-rl, safety]
+    access: open-access
+    maturity: reference
+    why: 'Introduces critique, revision, and AI feedback guided by an explicit set of principles.'
+    reviewed: '2026-08-03'
+  - id: llama2
+    name: Llama 2
+    url: https://arxiv.org/abs/2307.09288
+    type: report
+    stages: [sft, reward-modeling, online-rl, safety, evaluation]
+    access: open-access
+    maturity: reference
+    why: 'Provides unusually extensive public detail on industrial-scale post-training and safety evaluation.'
+    reviewed: '2026-08-03'
+  - id: dpo
+    name: Direct Preference Optimization
+    url: https://arxiv.org/abs/2305.18290
+    type: paper
+    stages: [offline-preference, preference-data]
+    access: open-access
+    maturity: reference
+    why: 'Derives a direct classification loss from the KL-regularized preference-learning objective.'
+    reviewed: '2026-08-03'
+  - id: ipo
+    name: A General Theoretical Paradigm to Understand Learning from Human Preferences
+    url: https://arxiv.org/abs/2310.12036
+    type: paper
+    stages: [offline-preference, foundations]
+    access: open-access
+    maturity: research
+    why: 'Analyzes preference optimization theoretically and proposes Identity Preference Optimization.'
+    reviewed: '2026-08-03'
+  - id: kto
+    name: KTO
+    url: https://arxiv.org/abs/2402.01306
+    type: paper
+    stages: [offline-preference]
+    access: open-access
+    maturity: research
+    why: 'Optimizes desirable and undesirable examples without requiring strictly paired comparisons.'
+    reviewed: '2026-08-03'
+  - id: orpo
+    name: ORPO
+    url: https://arxiv.org/abs/2403.07691
+    type: paper
+    stages: [sft, offline-preference]
+    access: open-access
+    maturity: research
+    why: 'Combines supervised likelihood and an odds-ratio preference penalty in one stage.'
+    reviewed: '2026-08-03'
+  - id: simpo
+    name: SimPO
+    url: https://arxiv.org/abs/2405.14734
+    type: paper
+    stages: [offline-preference]
+    access: open-access
+    maturity: research
+    why: 'Uses length-normalized policy likelihood and a target margin without a reference model.'
+    reviewed: '2026-08-03'
+  - id: online-dpo
+    name: Online DPO
+    url: https://arxiv.org/abs/2402.04792
+    type: paper
+    stages: [offline-preference, online-rl]
+    access: open-access
+    maturity: research
+    why: 'Studies preference optimization when response pairs are refreshed from the current policy.'
+    reviewed: '2026-08-03'
+  - id: rloo
+    name: Back to Basics with REINFORCE Leave-One-Out
+    url: https://arxiv.org/abs/2402.14740
+    type: paper
+    stages: [online-rl]
+    access: open-access
+    maturity: research
+    why: 'Revisits a critic-free REINFORCE baseline as a competitive and simpler RLHF method.'
+    reviewed: '2026-08-03'
+  - id: remax
+    name: ReMax
+    url: https://arxiv.org/abs/2310.10505
+    type: paper
+    stages: [online-rl]
+    access: open-access
+    maturity: research
+    why: 'Uses a greedy-response baseline to simplify sequence-level reinforcement learning for language models.'
+    reviewed: '2026-08-03'
+  - id: deepseekmath
+    name: DeepSeekMath
+    url: https://arxiv.org/abs/2402.03300
+    type: paper
+    stages: [verifiable-rl, online-rl]
+    access: open-access
+    maturity: reference
+    why: 'Introduces GRPO and connects group-relative optimization to mathematical-reasoning training.'
+    reviewed: '2026-08-03'
+  - id: deepseek-r1
+    name: DeepSeek-R1
+    url: https://arxiv.org/abs/2501.12948
+    type: report
+    stages: [verifiable-rl, online-rl, distillation]
+    access: open-access
+    maturity: reference
+    why: 'Shows large-scale reasoning RL, an RL-first variant, and distillation into smaller open models.'
+    reviewed: '2026-08-03'
+  - id: dapo
+    name: DAPO
+    url: https://arxiv.org/abs/2503.14476
+    type: paper
+    stages: [verifiable-rl, online-rl, systems]
+    access: open-access
+    maturity: research
+    why: 'Documents clipping, sampling, loss, and length choices that stabilize scaled reasoning RL.'
+    reviewed: '2026-08-03'
+  - id: reward-overoptimization
+    name: Scaling Laws for Reward Model Overoptimization
+    url: https://arxiv.org/abs/2210.10760
+    type: paper
+    stages: [reward-modeling, safety, evaluation]
+    access: open-access
+    maturity: reference
+    why: 'Quantifies how optimizing imperfect reward models can eventually reduce true objective quality.'
+    reviewed: '2026-08-03'
+  - id: verify-step-by-step
+    name: Let's Verify Step by Step
+    url: https://arxiv.org/abs/2305.20050
+    type: paper
+    stages: [process-supervision, reward-modeling, verifiable-rl]
+    access: open-access
+    maturity: reference
+    why: 'Compares outcome and process supervision for mathematical reasoning and releases PRM800K.'
+    reviewed: '2026-08-03'
+  - id: rewardbench-paper
+    name: RewardBench
+    url: https://arxiv.org/abs/2403.13787
+    type: paper
+    stages: [reward-modeling, evaluation]
+    access: open-access
+    maturity: active
+    why: 'Introduces a structured benchmark for comparing reward models across preference categories.'
+    reviewed: '2026-08-03'
+  - id: criticgpt
+    name: CriticGPT
+    url: https://arxiv.org/abs/2407.00215
+    type: paper
+    stages: [reward-modeling, process-supervision, safety]
+    access: open-access
+    maturity: research
+    why: 'Studies model-assisted human evaluation for detecting subtle errors in generated code.'
+    reviewed: '2026-08-03'
+  - id: self-rewarding-lm
+    name: Self-Rewarding Language Models
+    url: https://arxiv.org/abs/2401.10020
+    type: paper
+    stages: [reward-modeling, offline-preference]
+    access: open-access
+    maturity: research
+    why: 'Explores iterative preference-data generation using the language model itself as a judge.'
+    reviewed: '2026-08-03'
+  - id: tulu3
+    name: Tulu 3
+    url: https://arxiv.org/abs/2411.15124
+    type: report
+    stages: [sft, offline-preference, online-rl, evaluation]
+    access: open-access
+    maturity: active
+    why: 'Offers a transparent staged post-training recipe with open data, evaluation, and checkpoints.'
+    reviewed: '2026-08-03'
+  - id: trl
+    name: Hugging Face TRL
+    url: https://github.com/huggingface/trl
+    type: framework
+    stages: [sft, offline-preference, online-rl, verifiable-rl]
+    access: open-source
+    maturity: active
+    why: 'Provides accessible trainer implementations for supervised, preference, and RL post-training.'
+    reviewed: '2026-08-03'
+  - id: verl
+    name: verl
+    url: https://github.com/verl-project/verl
+    type: framework
+    stages: [online-rl, verifiable-rl, agentic-rl, systems]
+    access: open-source
+    maturity: active
+    why: 'Provides flexible Ray-orchestrated RL with multiple distributed training and rollout backends.'
+    reviewed: '2026-08-03'
+  - id: openrlhf
+    name: OpenRLHF
+    url: https://github.com/OpenRLHF/OpenRLHF
+    type: framework
+    stages: [sft, reward-modeling, online-rl, verifiable-rl, systems]
+    access: open-source
+    maturity: active
+    why: 'Implements scalable RLHF recipes with Ray, optimized inference, and distributed training.'
+    reviewed: '2026-08-03'
+  - id: nemo-rl
+    name: NVIDIA NeMo RL
+    url: https://github.com/NVIDIA-NeMo/RL
+    type: framework
+    stages: [sft, offline-preference, online-rl, agentic-rl, systems]
+    access: open-source
+    maturity: active
+    why: 'Supports scalable LLM and VLM post-training across PyTorch-native and Megatron backends.'
+    reviewed: '2026-08-03'
+  - id: slime
+    name: slime
+    url: https://github.com/THUDM/slime
+    type: framework
+    stages: [online-rl, verifiable-rl, agentic-rl, systems]
+    access: open-source
+    maturity: active
+    why: 'Connects high-performance training, SGLang rollout, and customizable agentic data generation.'
+    reviewed: '2026-08-03'
+  - id: skyrl
+    name: SkyRL
+    url: https://github.com/NovaSky-AI/SkyRL
+    type: framework
+    stages: [online-rl, verifiable-rl, agentic-rl]
+    access: open-source
+    maturity: active
+    why: 'Targets long-horizon and agentic reinforcement learning with extensible generators and environments.'
+    reviewed: '2026-08-03'
+  - id: art
+    name: Agent Reinforcement Trainer
+    url: https://github.com/OpenPipe/ART
+    type: framework
+    stages: [agentic-rl, online-rl]
+    access: open-source
+    maturity: active
+    why: 'Exposes an application-oriented path for training tool-using agents from trajectory rewards.'
+    reviewed: '2026-08-03'
+  - id: trlx
+    name: TRLX
+    url: https://github.com/CarperAI/trlx
+    type: framework
+    stages: [online-rl, foundations]
+    access: open-source
+    maturity: reference
+    why: 'A historically important open RLHF implementation useful for studying system decomposition.'
+    reviewed: '2026-08-03'
+  - id: deepspeed-chat
+    name: DeepSpeed-Chat
+    url: https://github.com/deepspeedai/DeepSpeedExamples/tree/master/applications/DeepSpeed-Chat
+    type: framework
+    stages: [sft, reward-modeling, online-rl, systems]
+    access: open-source
+    maturity: reference
+    why: 'Demonstrates the actor, reference, reward, and critic architecture on DeepSpeed.'
+    reviewed: '2026-08-03'
+  - id: llama-factory
+    name: LLaMA-Factory
+    url: https://github.com/hiyouga/LLaMA-Factory
+    type: framework
+    stages: [sft, reward-modeling, offline-preference]
+    access: open-source
+    maturity: active
+    why: 'Provides broad model coverage and configuration-driven supervised and preference tuning.'
+    reviewed: '2026-08-03'
+  - id: axolotl
+    name: Axolotl
+    url: https://github.com/axolotl-ai-cloud/axolotl
+    type: framework
+    stages: [sft, offline-preference]
+    access: open-source
+    maturity: active
+    why: 'Offers reproducible configuration-based fine-tuning across many open model architectures.'
+    reviewed: '2026-08-03'
+  - id: unsloth
+    name: Unsloth
+    url: https://github.com/unslothai/unsloth
+    type: framework
+    stages: [sft, offline-preference, verifiable-rl]
+    access: open-source
+    maturity: active
+    why: 'Focuses on memory-efficient local post-training and accessible small-scale RL experiments.'
+    reviewed: '2026-08-03'
+  - id: peft
+    name: Hugging Face PEFT
+    url: https://github.com/huggingface/peft
+    type: framework
+    stages: [sft, offline-preference, systems]
+    access: open-source
+    maturity: stable
+    why: 'Implements LoRA and related adapter methods used to reduce post-training memory and storage.'
+    reviewed: '2026-08-03'
+  - id: alignment-handbook
+    name: Alignment Handbook
+    url: https://github.com/huggingface/alignment-handbook
+    type: framework
+    stages: [sft, offline-preference, evaluation]
+    access: open-source
+    maturity: reference
+    why: 'Provides educational recipes and configs for supervised and preference-based alignment.'
+    reviewed: '2026-08-03'
+  - id: vllm
+    name: vLLM
+    url: https://github.com/vllm-project/vllm
+    type: framework
+    stages: [online-rl, systems]
+    access: open-source
+    maturity: active
+    why: 'A common high-throughput rollout backend with continuous batching and paged KV caching.'
+    reviewed: '2026-08-03'
+  - id: sglang
+    name: SGLang
+    url: https://github.com/sgl-project/sglang
+    type: framework
+    stages: [online-rl, agentic-rl, systems]
+    access: open-source
+    maturity: active
+    why: 'A high-performance serving runtime deeply integrated with several modern RL training stacks.'
+    reviewed: '2026-08-03'
+  - id: megatron-lm
+    name: Megatron-LM
+    url: https://github.com/NVIDIA/Megatron-LM
+    type: framework
+    stages: [systems]
+    access: open-source
+    maturity: active
+    why: 'Provides multidimensional parallelism for training large dense and mixture-of-experts models.'
+    reviewed: '2026-08-03'
+  - id: deepspeed
+    name: DeepSpeed
+    url: https://github.com/deepspeedai/DeepSpeed
+    type: framework
+    stages: [systems]
+    access: open-source
+    maturity: stable
+    why: 'Provides ZeRO sharding and distributed-training primitives used by post-training frameworks.'
+    reviewed: '2026-08-03'
+  - id: ray
+    name: Ray
+    url: https://github.com/ray-project/ray
+    type: framework
+    stages: [systems, agentic-rl]
+    access: open-source
+    maturity: stable
+    why: 'Orchestrates heterogeneous rollout, reward, training, and environment actors across clusters.'
+    reviewed: '2026-08-03'
+  - id: nemo-gym
+    name: NVIDIA NeMo Gym
+    url: https://github.com/NVIDIA-NeMo/Gym
+    type: framework
+    stages: [agentic-rl, verifiable-rl, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Provides scalable environments and verifiers for model and agent reinforcement learning.'
+    reviewed: '2026-08-03'
+  - id: tinker
+    name: Tinker
+    url: https://thinkingmachines.ai/tinker/
+    type: platform
+    stages: [sft, offline-preference, online-rl, distillation]
+    access: commercial
+    maturity: active
+    why: 'Exposes remote sampling and forward-backward primitives for programmable post-training research.'
+    reviewed: '2026-08-03'
+  - id: openai-rft
+    name: OpenAI Reinforcement Fine-Tuning
+    url: https://platform.openai.com/docs/guides/reinforcement-fine-tuning
+    type: platform
+    stages: [online-rl, verifiable-rl, evaluation]
+    access: commercial
+    maturity: active
+    why: 'Productizes model rollouts, custom graders, and reinforcement updates for supported models.'
+    reviewed: '2026-08-03'
+  - id: hh-rlhf
+    name: Anthropic HH-RLHF
+    url: https://huggingface.co/datasets/Anthropic/hh-rlhf
+    type: dataset
+    stages: [preference-data, reward-modeling, safety]
+    access: open-data
+    maturity: reference
+    why: 'A foundational helpfulness, harmlessness, and red-team comparison dataset for RLHF research.'
+    reviewed: '2026-08-03'
+  - id: shp
+    name: Stanford Human Preferences
+    url: https://huggingface.co/datasets/stanfordnlp/SHP
+    type: dataset
+    stages: [preference-data, reward-modeling]
+    access: open-data
+    maturity: reference
+    why: 'Contains naturally occurring preference signals across diverse discussion topics and communities.'
+    reviewed: '2026-08-03'
+  - id: ultrafeedback
+    name: UltraFeedback
+    url: https://huggingface.co/datasets/openbmb/UltraFeedback
+    type: dataset
+    stages: [preference-data, reward-modeling, offline-preference]
+    access: open-data
+    maturity: active
+    why: 'Provides synthetic multi-aspect feedback and comparisons used in many open alignment recipes.'
+    reviewed: '2026-08-03'
+  - id: helpsteer2
+    name: HelpSteer2
+    url: https://huggingface.co/datasets/nvidia/HelpSteer2
+    type: dataset
+    stages: [preference-data, reward-modeling]
+    access: open-data
+    maturity: active
+    why: 'Provides openly licensed human annotations across multiple response-quality attributes.'
+    reviewed: '2026-08-03'
+  - id: pku-saferlhf
+    name: PKU-SafeRLHF
+    url: https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF
+    type: dataset
+    stages: [preference-data, safety, reward-modeling]
+    access: open-data
+    maturity: active
+    why: 'Separates helpfulness and safety preferences for multi-objective alignment experiments.'
+    reviewed: '2026-08-03'
+  - id: oasst1
+    name: OpenAssistant OASST1
+    url: https://huggingface.co/datasets/OpenAssistant/oasst1
+    type: dataset
+    stages: [sft, preference-data]
+    access: open-data
+    maturity: reference
+    why: 'A multilingual human-generated conversation tree with rankings and rich message metadata.'
+    reviewed: '2026-08-03'
+  - id: tulu3-sft-data
+    name: Tulu 3 SFT Mixture
+    url: https://huggingface.co/datasets/allenai/tulu-3-sft-mixture
+    type: dataset
+    stages: [sft]
+    access: open-data
+    maturity: active
+    why: 'A documented mixture connected to an open and reproducible instruction-tuning recipe.'
+    reviewed: '2026-08-03'
+  - id: prm800k
+    name: PRM800K
+    url: https://github.com/openai/prm800k
+    type: dataset
+    stages: [process-supervision, reward-modeling, verifiable-rl]
+    access: open-data
+    maturity: reference
+    why: 'Contains hundreds of thousands of human labels over intermediate mathematical reasoning steps.'
+    reviewed: '2026-08-03'
+  - id: math-dataset
+    name: MATH
+    url: https://github.com/hendrycks/math
+    type: dataset
+    stages: [verifiable-rl, evaluation]
+    access: open-data
+    maturity: reference
+    why: 'Provides competition mathematics problems with answers suitable for verifiable reasoning studies.'
+    reviewed: '2026-08-03'
+  - id: gsm8k
+    name: GSM8K
+    url: https://github.com/openai/grade-school-math
+    type: dataset
+    stages: [verifiable-rl, evaluation]
+    access: open-data
+    maturity: reference
+    why: 'A widely used arithmetic reasoning dataset with simple final-answer verification.'
+    reviewed: '2026-08-03'
+  - id: apps
+    name: APPS
+    url: https://github.com/hendrycks/apps
+    type: dataset
+    stages: [verifiable-rl, agentic-rl, evaluation]
+    access: open-data
+    maturity: reference
+    why: 'Provides programming problems and executable tests for outcome-based code training.'
+    reviewed: '2026-08-03'
+  - id: swe-bench
+    name: SWE-bench
+    url: https://github.com/SWE-bench/SWE-bench
+    type: benchmark
+    stages: [agentic-rl, verifiable-rl, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Evaluates repository-level issue resolution in versioned software environments with tests.'
+    reviewed: '2026-08-03'
+  - id: rewardbench
+    name: RewardBench Repository
+    url: https://github.com/allenai/reward-bench
+    type: benchmark
+    stages: [reward-modeling, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Provides code, datasets, and leaderboards for standardized reward-model evaluation.'
+    reviewed: '2026-08-03'
+  - id: lm-eval-harness
+    name: Language Model Evaluation Harness
+    url: https://github.com/EleutherAI/lm-evaluation-harness
+    type: framework
+    stages: [evaluation]
+    access: open-source
+    maturity: stable
+    why: 'Runs a broad set of reproducible language-model tasks across multiple inference backends.'
+    reviewed: '2026-08-03'
+  - id: lighteval
+    name: LightEval
+    url: https://github.com/huggingface/lighteval
+    type: framework
+    stages: [evaluation]
+    access: open-source
+    maturity: active
+    why: 'Offers configurable evaluation workflows for local, distributed, and hosted language models.'
+    reviewed: '2026-08-03'
+  - id: alpacaeval
+    name: AlpacaEval
+    url: https://github.com/tatsu-lab/alpaca_eval
+    type: benchmark
+    stages: [evaluation]
+    access: open-source
+    maturity: active
+    why: 'Provides automated pairwise instruction-following evaluation with explicit judge methodology.'
+    reviewed: '2026-08-03'
+  - id: livebench
+    name: LiveBench
+    url: https://github.com/LiveBench/LiveBench
+    type: benchmark
+    stages: [evaluation]
+    access: open-source
+    maturity: active
+    why: 'Uses frequently refreshed tasks to reduce static benchmark contamination and judge dependence.'
+    reviewed: '2026-08-03'
+  - id: bfcl
+    name: Berkeley Function Calling Leaderboard
+    url: https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard
+    type: benchmark
+    stages: [agentic-rl, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Evaluates function selection and argument generation for tool-using language models.'
+    reviewed: '2026-08-03'
+  - id: tau-bench
+    name: tau-bench
+    url: https://github.com/sierra-research/tau-bench
+    type: benchmark
+    stages: [agentic-rl, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Tests conversational agents interacting with tools and rule-constrained simulated domains.'
+    reviewed: '2026-08-03'
+  - id: harmbench
+    name: HarmBench
+    url: https://github.com/centerforaisafety/HarmBench
+    type: benchmark
+    stages: [safety, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Provides a standardized evaluation framework for harmful behavior and red-teaming methods.'
+    reviewed: '2026-08-03'
+  - id: strongreject
+    name: StrongREJECT
+    url: https://github.com/dsbowen/strong_reject
+    type: benchmark
+    stages: [safety, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Evaluates jailbreak compliance with a rubric intended to improve over brittle keyword metrics.'
+    reviewed: '2026-08-03'
+  - id: jailbreakbench
+    name: JailbreakBench
+    url: https://github.com/JailbreakBench/jailbreakbench
+    type: benchmark
+    stages: [safety, evaluation]
+    access: open-source
+    maturity: active
+    why: 'Provides artifacts and evaluation protocols for reproducible jailbreak research.'
+    reviewed: '2026-08-03'
+  - id: inspect-ai
+    name: Inspect AI
+    url: https://github.com/UKGovernmentBEIS/inspect_ai
+    type: framework
+    stages: [safety, evaluation, agentic-rl]
+    access: open-source
+    maturity: active
+    why: 'Provides a structured framework for model and agent evaluations with sandboxed tools.'
+    reviewed: '2026-08-03'
+  - id: nist-ai-rmf
+    name: NIST AI Risk Management Framework
+    url: https://www.nist.gov/itl/ai-risk-management-framework
+    type: standard
+    stages: [safety, evaluation]
+    access: open-access
+    maturity: stable
+    why: 'Offers a governance vocabulary for mapping, measuring, managing, and documenting AI risks.'
+    reviewed: '2026-08-03'

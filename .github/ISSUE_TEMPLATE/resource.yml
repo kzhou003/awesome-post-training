@@ -1,0 +1,34 @@
+name: Suggest a resource
+description: Propose a high-signal post-training resource
+title: '[Resource] '
+labels: ['resource']
+body:
+  - type: input
+    id: canonical_url
+    attributes:
+      label: Canonical URL
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Resource type
+      options: [paper, framework, tool, dataset, benchmark, platform, book, course, report, standard]
+    validations:
+      required: true
+  - type: textarea
+    id: learning_value
+    attributes:
+      label: Why does it belong?
+      description: Explain the post-training stage, evidence, and learning value.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Curation checks
+      options:
+        - label: I used a primary or official source.
+          required: true
+        - label: I checked licensing/provenance where applicable.
+          required: true
