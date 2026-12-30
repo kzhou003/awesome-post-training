@@ -34,6 +34,7 @@ Read primary papers in dependency order. “Frontier” entries are useful hypot
 3. Shao et al. (2024), [DeepSeekMath / GRPO](https://arxiv.org/abs/2402.03300).
 4. DeepSeek-AI (2025), [DeepSeek-R1](https://arxiv.org/abs/2501.12948).
 5. Yu et al. (2025), [DAPO](https://arxiv.org/abs/2503.14476) — documents stabilizing choices for large-scale reasoning RL.
+6. Ramasubramanian et al. (2026), [TailRL / Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987) — drop-in replacement for the RLOO/GRPO advantage that optimizes the upper tail of the reward distribution (best-of-k) rather than the mean.
 
 Whenever a derivative algorithm changes clipping, normalization, sampling or token aggregation, compare equations and code rather than relying on the acronym.
 
